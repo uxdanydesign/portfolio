@@ -90,6 +90,7 @@
   /* Para agregar una canción: sube el mp3 al repo 'songs' y agrega una línea aquí.
      file = nombre exacto del archivo (con espacios, sin %20). La portada se busca sola en covers/<nombre-en-minusculas-con-guiones>.webp */
   const playlist = [
+    { name: 'Sexy Magic', artists: ['CA7RIEL & Paco Amoroso'], file: 'CA7RIEL & Paco Amoroso - Sexy Magic (from GTAVI_ The Album).mp3' },
     { name: 'Blood In Your Eyes', artists: ['Tove Lo'], file: 'Tove Lo - Blood In Your Eyes (from GTAVI_ The Album).mp3' },
     { name: 'Suzuki', artists: ['Fuerza Regida'], file: 'Fuerza Regida - Suzuki (from GTAVI_ The Album).mp3' },
     { name: 'Flower In A Hurricane', artists: ['Justice'], file: 'justice-flower-in-a-hurricane.mp3' },
